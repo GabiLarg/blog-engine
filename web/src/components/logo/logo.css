@@ -1,0 +1,21 @@
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: 'Space Mono';
+    font-size: 5rem;
+    color: var(--color-accent)
+}
+
+.logo-subtitle {
+    font-family: 'Pacifico', cursive;
+    font-size: 1.6em;
+    color: #F2EDE4;
+    transform: rotate(-10deg)  translateX(2rem);
+    align-self: flex-end;
+    margin-top: -0.5em;
+}

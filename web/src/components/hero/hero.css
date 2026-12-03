@@ -1,0 +1,23 @@
+.hero{
+    display:flex;
+    direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+
+}
+
+.hero-title{
+     font-family: 'Space Mono';
+}
+
+.hero-cursor{
+    animation: blinker 1s linear infinite;
+    color: var(--color-accent);
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}

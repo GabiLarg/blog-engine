@@ -1,0 +1,28 @@
+:root {
+  --color-background: #0a0a0a;
+  --color-text: #e6e6e6;
+  --color-accent: #ffbf00;
+  
+  color-scheme: dark;
+  
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+
